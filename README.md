@@ -1,5 +1,7 @@
 # Linux Log Analysis and Health-Check Toolkit
 
+![Find the errors in the noise Group journal events by service and count how many have error severity. unit: api   ·   errors: 1   ·   entries: 2](assets/project-illustration.jpg)
+
 **Portfolio project #35**  
 **Target roles:** Cloud & Technical Support  
 **Suggested stack:** Bash, Python, cron
