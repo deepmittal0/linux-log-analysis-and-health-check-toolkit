@@ -1,13 +1,19 @@
-# Linux Log Analysis and Health-Check Toolkit
+# Linux Journal Analysis Toolkit
 
-![Find the errors in the noise Group journal events by service and count how many have error severity. unit: api   ·   errors: 1   ·   entries: 2](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #35**  
-**Target roles:** Cloud & Technical Support  
-**Suggested stack:** Bash, Python, cron
+## Problem and solution
+Parses journalctl JSON-lines exports, groups entries by systemd unit and counts error-priority events.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python journal_analysis.py
+python -m unittest discover -s tests
+```
+
+## Limitations
+On Linux, export authorized logs with journalctl -o json. Live Bash health checks and cron automation are not included.
+
+All bundled examples are synthetic.
